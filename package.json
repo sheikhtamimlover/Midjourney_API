@@ -1,0 +1,37 @@
+{
+  "name": "midjourney_api",
+  "version": "1.0.0",
+  "description": "WeShop.ai Midjourney API Automation Server - Auto account management, image generation proxy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "weshop",
+    "midjourney",
+    "ai",
+    "automation",
+    "api"
+  ],
+  "author": "ST | Sheikh Tamim",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "axios-cookiejar-support": "^6.0.5",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "html-to-text": "^9.0.5",
+    "image-size": "^2.0.2",
+    "multer": "^2.1.1",
+    "tough-cookie": "^6.0.1",
+    "user-agents": "^1.1.673"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sheikhtamimlover/Midjourney_API"
+  }
+}

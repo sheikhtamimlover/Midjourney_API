@@ -3,13 +3,6 @@
 ![Preview 1](./photo/image1.png)
 ![Preview 2](./photo/image2.png)
 
-## 🚀 About This Repo
-**Author / Maintainer:** Sheikh Tamim (`ST`, GitHub: `sheikhtamimlover`)
-
-This repository is an enhanced fork of the original WeShop-Midjourney project by [smfahimbd](https://github.com/smfahimbd/WeShop-Midjourney). 
-
-- Main original project: https://github.com/smfahimbd/WeShop-Midjourney
-- This enhanced repo: https://github.com/sheikhtamimlover/Midjourney_API
 
 ## 🔧 What It Does
 A Node.js Express API server that automates Midjourney-style image generation through WeShop.ai, including:
@@ -94,4 +87,12 @@ curl "http://localhost:3000/mj?prompt=Neon+cyberpunk+city&model=Midjourney_6_1&r
 💡 If you want a copy-ready starter command, use:
 ```bash
 curl "http://localhost:3000/mj?prompt=Epic+fantasy+mountain&model=Midjourney_6_1&ratio=1:1"
+
+## 🚀 About This Repo
+**Author / Maintainer:** Sheikh Tamim (`ST`, GitHub: `sheikhtamimlover`)
+
+This repository is an enhanced fork of the original WeShop-Midjourney project by [smfahimbd](https://github.com/smfahimbd/WeShop-Midjourney). 
+
+- Main original project: https://github.com/smfahimbd/WeShop-Midjourney
+- This enhanced repo: https://github.com/sheikhtamimlover/Midjourney_API
 ```
